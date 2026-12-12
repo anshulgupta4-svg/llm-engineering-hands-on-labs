@@ -61,8 +61,8 @@ Develop practical, end-to-end expertise in LLM inference, serving, orchestration
 
 | Phase | Module | Status |
 |---|---|---|
-| 1A | Basic inference | In progress |
-| 1B | Inference serving | Pending |
+| 1A | Basic inference | Completed |
+| 1B | Inference serving | In Progress |
 | 1C | Inference orchestration | On hold |
 | 2 | Benchmarking and optimization | Pending |
 | 3 | Model fine-tuning | Pending |
