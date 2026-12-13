@@ -59,11 +59,9 @@ shared model.
 
 **Status: Pending**
 
-- Understand KV cache allocation
-- Understand PagedAttention
-- Analyze GPU memory utilization
-- Understand prefix caching
-- Explore memory management during inference
+- Send multiple requests with a shared prompt prefix
+- Observe prefix cache reuse and cache hit rate
+- Understand the impact of prefix caching on prefill latency
 
 #### 1B.4 — Continuous Batching
 
