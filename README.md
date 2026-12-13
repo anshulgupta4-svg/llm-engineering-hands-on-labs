@@ -12,14 +12,15 @@ and deployment across different accelerator platforms.
 |---|---|---|---|---|
 | 1 - Basic Inference | Deploy Qwen using PyTorch and Hugging Face | Tokenization, model weights, prefill, decode, detokenization | Colab | Completed |
 | 2 - Offline Inference | Deploy Qwen using vLLM Python APIs | Sampling, generate(), chat(), chat templates | Colab | Completed |
-| 3 - Online Inference | Deploy Qwen and Llama using vLLM API server | HTTP endpoints, OpenAI SDK, remote API access | Colab / RunPod | In Progress |
-| 4 - KV Cache and PagedAttention | Send shared-prefix requests and measure cache reuse | KV cache, block allocation, prefix caching, cache hit rate | Colab | Completed |
+| 3 - Online Inference | Deploy Qwen and Llama using vLLM API server and provide remote API access to friends | HTTP endpoints, OpenAI SDK, remote API access, authentication | Colab / RunPod | In Progress |
+| 4 - KV Cache and Prefix Caching | Send shared-prefix requests and measure cache reuse | KV cache, prefix caching, cache hit rate | Colab | Completed |
+| 4 - PagedAttention | Analyze KV cache memory allocation and efficiency | Block allocation, memory fragmentation, GPU memory management | Colab | On Hold |
 | 5 - Continuous Batching | Compare sequential and concurrent requests | Batching, concurrency, request scheduling | Colab | Completed |
-| 6 - Performance Benchmarking | Deploy a secured API endpoint, share access with friends, collect real-user traffic and run controlled benchmarks | TTFT, ITL, throughput, goodput, GPU utilization, cost per million tokens | RunPod | Pending |
+| 6 - Performance Benchmarking | Collect real-user API traffic from friends and run controlled benchmarks | TTFT, ITL, throughput, goodput, GPU utilization, cost per million tokens | RunPod | Pending |
 | 7 - Inference Optimization | Apply and benchmark optimization techniques | Quantization, speculative decoding, parallelism, prefill/decode disaggregation | Rented GPUs | Pending |
 | 8 - Inference Orchestration | Deploy workloads using Kubernetes, KServe, Envoy and llm-d | Routing, scheduling, load balancing, distributed serving | Kubernetes | On Hold |
-| 9 - Model Fine-Tuning | Fine-tune a pretrained model using a custom dataset | SFT, PEFT, LoRA, QLoRA, adapter weights | Colab / RunPod | Pending |
-| 10 - Model Training | Train a small model using PyTorch | Forward pass, backpropagation, gradients, loss, checkpoints | Colab / RunPod | Pending |
+| 9 - Model Fine-Tuning | Fine-tune a pretrained model using a custom dataset | SFT, PEFT, LoRA, QLoRA, adapter weights, model merging | Colab / RunPod | Pending |
+| 10 - Model Training | Train a small model using PyTorch | Forward pass, backpropagation, gradients, loss, optimizers, checkpoints | Colab / RunPod | Pending |
 | 11 - Deployment and Evaluation | Deploy and compare original and fine-tuned models | Accuracy, latency, throughput, memory, cost | RunPod | Pending |
 
 ## Lab Deliverables
