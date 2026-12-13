@@ -41,7 +41,7 @@ vLLM's Python interface without an HTTP API server.
 
 #### 1B.2 — Online Inference and API Serving
 
-**Status: In Progress**
+**Status: Completed**
 
 - Deploy Qwen as an OpenAI-compatible API server
 - Understand HTTP API endpoints
