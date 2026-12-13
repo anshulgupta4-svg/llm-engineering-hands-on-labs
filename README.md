@@ -13,7 +13,7 @@ and deployment across different accelerator platforms.
 | 1 - Basic Inference | Deploy Qwen using PyTorch and Hugging Face | Tokenization, model weights, prefill, decode, detokenization | Colab | Completed |
 | 2 - Offline Inference | Deploy Qwen using vLLM Python APIs | Sampling, generate(), chat(), chat templates | Colab | Completed |
 | 3 - Online Inference | Deploy Qwen using vLLM API server and send inference requests using OpenAI SDK | HTTP endpoints, OpenAI SDK, client-server architecture | Colab | Completed |
-| 4 - KV Cache and Prefix Caching | Send shared-prefix requests and measure cache reuse | KV cache, prefix caching, cache hit rate | Colab | Completed |
+| 4 - KV Cache and Prefix Caching | Send shared-prefix requests and measure cache reuse | KV cache, prefix caching, cache hit rate | Colab | Pending |
 | 4 - PagedAttention | Analyze KV cache memory allocation and efficiency | Block allocation, memory fragmentation, GPU memory management | Colab | On Hold |
 | 5 - Continuous Batching | Compare sequential and concurrent requests | Batching, concurrency, request scheduling | Colab | Pending |
 | 6 - Performance Benchmarking | Deploy Qwen on RunPod, provide secure remote API access to friends, collect real-user traffic and run controlled synthetic benchmarks | Remote API access, authentication, TTFT, ITL, throughput, goodput, GPU utilization, cost per million tokens | RunPod | Pending |
