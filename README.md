@@ -67,12 +67,13 @@ shared model.
 
 #### 1B.4 — Continuous Batching
 
-**Status: Pending**
+**Status: Completed**
 
 - Understand static vs. continuous batching
 - Submit multiple inference requests
 - Understand request scheduling
 - Observe concurrent request processing
+- Using threadpool executer command for concurrent user and for loop for loop for sequential 
 
 ### 1C — Inference Orchestration
 
